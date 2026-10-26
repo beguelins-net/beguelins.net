@@ -1,4 +1,4 @@
-baseURL = "https://dev.beguelins.net"
+baseURL = "https://beguelins.net"
 locale = 'fr-fr'
 title = "Site web de l'association Béguelins-Béguelines"
 theme = "github.com/gohugo-ananke/ananke/v2"
