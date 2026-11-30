@@ -2,14 +2,16 @@
 title: Home
 date: 2022-03-17T06:35:00
 description: Page d'accueil
-status: published
+image: /img/9.jpg
 author: geneb
+category: pages
 coverImage: ''
 publishedAt: 2022-03-17T05:35:07.322Z
-weight: 1
 slug: home
-category: pages
+status: published
+weight: 1
 ---
+
 # Bienvenue sur le site de l'association Béguelins - Béguelines
 
 BÉGUELIN, gentilé des habitants de LANTENAY dans l’Ain, est sans doute issu du français bègue,
@@ -24,4 +26,4 @@ L'été est bien avancé et la canicule est là ! Même les nuits ne sont pas fr
 
 Merci Mathieu.
 
-![](/img/Aout_2025.jpg)
+![](/img/9.jpg)
