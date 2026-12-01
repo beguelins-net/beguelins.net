@@ -22,4 +22,5 @@ d’habitants : dans les petits villages, il existe souvent différentes associa
 pas toujours les moyens pour mettre en œuvre leurs projets ; « Béguelins, Béguelines »,
 tout en animant le village, a souhaité fédérer des moyens pour l’ensemble des associations du village.
 
+
 ![Les béguelin(e)s aux vieux clous](/img/IMG_20260905_171408.jpg)
