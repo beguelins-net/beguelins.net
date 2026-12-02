@@ -1,6 +1,6 @@
 ---
 title: Home
-date: 2026-12-01T16:42:00
+date: 2026-12-02T17:02:00
 description: Page d'accueil
 image: /img/9.jpg
 author: geneb
